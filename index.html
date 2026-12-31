@@ -178,20 +178,20 @@
   <div class="sheet">
     <header>
       <h1>40 Day Bible Reading Plan</h1>
-      <p>Days 12–40 • Circle each chapter as you read</p>
+      <p>Days 20–40 • Circle each chapter as you read</p>
     </header>
     <div class="grid" id="plan"></div>
   </div>
 <script>
 const days = [
-  ["Day 12", ["1 Ch 6","Ps 81","Ps 88","Ps 92","Ps 93","1 Ch 7","1 Ch 8","1 Ch 9","1 Ch 10","Ps 102","Ps 103","Ps 104","2 Sam 5","1 Ch 11","1 Ch 12","Ps 133","Ps 106","Ps 107","1 Ch 13","1 Ch 14","1 Ch 15","1 Ch 16","Ps 1","Ps 2","Ps 15","Ps 22","Ps 23","Ps 24","Ps 47","Ps 68","Ps 89","Ps 96","Ps 100","Ps 101","Ps 105","Ps 132","2 Sam 6","2 Sam 7","1 Ch 17"]],
+  /*["Day 12", ["1 Ch 6","Ps 81","Ps 88","Ps 92","Ps 93","1 Ch 7","1 Ch 8","1 Ch 9","1 Ch 10","Ps 102","Ps 103","Ps 104","2 Sam 5","1 Ch 11","1 Ch 12","Ps 133","Ps 106","Ps 107","1 Ch 13","1 Ch 14","1 Ch 15","1 Ch 16","Ps 1","Ps 2","Ps 15","Ps 22","Ps 23","Ps 24","Ps 47","Ps 68","Ps 89","Ps 96","Ps 100","Ps 101","Ps 105","Ps 132","2 Sam 6","2 Sam 7","1 Ch 17"]],
   ["Day 13", ["Ps 25","Ps 29","Ps 33","Ps 36","Ps 39","2 Sam 8","2 Sam 9","1 Ch 18","Ps 50","Ps 53","Ps 60","Ps 75","2 Sam 10","1 Ch 19","Ps 20","Ps 65","Ps 66","Ps 67","Ps 69","Ps 70","2 Sam 11","2 Sam 12","1 Ch 20","Ps 32","Ps 51","Ps 86","Ps 122","2 Sam 13","2 Sam 14"]],
   ["Day 14", ["2 Sam 15","Ps 3","Ps 4","Ps 12","Ps 13","Ps 28","Ps 55","2 Sam 16","2 Sam 17","2 Sam 18","Ps 26","Ps 40","Ps 58","Ps 61","Ps 62","Ps 64","2 Sam 19","2 Sam 20","2 Sam 21","Ps 5","Ps 38","Ps 41","Ps 42"]],
   ["Day 15", ["2 Sam 22","2 Sam 23","Ps 57","Ps 95","Ps 97","Ps 98","Ps 99","2 Sam 24","1 Ch 21","1 Ch 22","Ps 108","Ps 109","Ps 110","1 Ch 23","1 Ch 24","1 Ch 25","Ps 131","Ps 138","Ps 139","Ps 143","Ps 144","Ps 145","1 Ch 26"]],
   ["Day 16", ["1 Ch 27","1 Ch 28","1 Ch 29","Ps 127","Ps 111","Ps 112","Ps 113","Ps 114","Ps 115","Ps 116","Ps 117","Ps 118","1 Kg 1","1 Kg 2","Ps 37","Ps 71","Ps 94"]],
   ["Day 17", ["Ps 119","1 Kg 3","1 Kg 4","2 Ch 1","Ps 72","Songs 1","Songs 2","Songs 3","Songs 4","Songs 5","Songs 6","Songs 7","Songs 8","Prov 1","Prov 2","Prov 3","Prov 4","Prov 5"]],
   ["Day 18", ["Prov 6","Prov 7","Prov 8","Prov 9","Prov 10","Prov 11","Prov 12","Prov 13","Prov 14","Prov 15","Prov 16","Prov 17","Prov 18","Prov 19","Prov 20","Prov 21","Prov 22","Prov 23"]],
-  ["Day 19", ["Prov 24","1 Kg 5","1 Kg 6","2 Ch 2","2 Ch 3","1 Kg 7","2 Ch 4","1 Kg 8","2 Ch 5","2 Ch 6","2 Ch 7","Ps 136","Ps 134","Ps 146","Ps 147","Ps 148","Ps 149","Ps 150"]],
+  ["Day 19", ["Prov 24","1 Kg 5","1 Kg 6","2 Ch 2","2 Ch 3","1 Kg 7","2 Ch 4","1 Kg 8","2 Ch 5","2 Ch 6","2 Ch 7","Ps 136","Ps 134","Ps 146","Ps 147","Ps 148","Ps 149","Ps 150"]],*/
   ["Day 20", ["1 Kgs 9","2 Ch 8","Prov 25","Prov 26","Prov 27","Prov 28","Prov 29","Ecc 1","Ecc 2","Ecc 3","Ecc 4","Ecc 5","Ecc 6","Ecc 7","Ecc 8","Ecc 9","Ecc 10","Ecc 11","Ecc 12","1 Kgs 10"]],
   ["Day 21", ["1 Kgs 11","2 Ch 9","Prov 30","Prov 31","1 Kgs 12","1 Kgs 13","1 Kgs 14","2 Ch 10","2 Ch 11","2 Ch 12","1 Kgs 15","2 Ch 13","2 Ch 14","2 Ch 15","2 Ch 16","1 Kgs 16","2 Ch 17","1 Kgs 17","1 Kgs 18","1 Kgs 19","1 Kgs 20","1 Kgs 21","1 Kgs 22","2 Ch 18","2 Ch 19"]],
   ["Day 22", ["1 Kgs 11",	"2 Ch 9",	"Prov 30",	"Prov 31",	"1 Kgs 12",	"1 Kgs 13",	"1 Kgs 14",	"2 Ch 10",	"2 Ch 11",	"2 Ch 12",	"1 Kgs 15",	"2 Ch 13",	"2 Ch 14",	"2 Ch 15",	"2 Ch 16",	"1 Kgs 16",	"2 Ch 17",	"1 Kgs 17",	"1 Kgs 18",	"1 Kgs 19",	"1 Kgs 20",	"1 Kgs 21",	"1 Kgs 22",	"2 Ch 18",	"2 Ch 19"]],
