@@ -215,7 +215,7 @@ const days = [
   ["Day 40",["Heb 11",	"Heb 12",	"Heb 13",	"2 Tim 1",	"2 Tim 2",	"2 Tim 3",	"2 Tim 4",	"2 Pet 1",	"2 Pet 2",	"2 Pet 3",	"Jude 1",	"1 John 1",	"1 John 2",	"1 John 3",	"1 John 4",	"1 John 5",	"2 John 1",	"3 John 1",	"Rev 1",	"Rev 2",	"Rev 3",	"Rev 4",	"Rev 5",	"Rev 6",	"Rev 7",	"Rev 8",	"Rev 9",	"Rev 10",	"Rev 11",	"Rev 12",	"Rev 13",	"Rev 14",	"Rev 15",	"Rev 16",	"Rev 17",	"Rev 18",	"Rev 19",	"Rev 20",	"Rev 21",	"Rev 22",]]
 ];
 const tones = ["tone-slate", "tone-terracotta", "tone-olive", "tone-cocoa", ""];
-const icons = ["✦", "§", "✧", "◈", "·"];
+const icons = ["✦", "+", "✧", "◈", "·"];
 const root = document.getElementById("plan");
 days.forEach(([label, items], i) => {
   const tone = tones[(i * 2 + (i % 2)) % tones.length];
