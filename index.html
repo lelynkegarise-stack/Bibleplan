@@ -8,90 +8,172 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    background: #faf6f1;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(244, 214, 216, 0.45) 0, transparent 28%),
+      radial-gradient(circle at 88% 82%, rgba(203, 222, 206, 0.45) 0, transparent 30%),
+      #fdf8f4;
     font-family: "Georgia", serif;
-    color: #4a423d;
+    color: #4b413c;
   }
+
+  /* Outer journal sheet with soft double-lace framing */
   .sheet {
     max-width: 7.8in;
     margin: 0 auto;
     background: #fffdfb;
-    border: 2px solid #9db2a0;
-    outline: 3px double #e0bfa8;
-    outline-offset: -8px;
-    padding: 20px 22px;
-    border-radius: 16px;
+    border: 1.5px solid #e6cec4;
+    box-shadow:
+      0 0 0 7px #fffdfb,
+      0 0 0 8.5px #c5d5c7,
+      0 14px 32px rgba(92, 72, 63, 0.08);
+    padding: 22px 24px 26px;
+    border-radius: 26px;
   }
+
+  /* Cute ribbon-like header */
   header {
     text-align: center;
-    border-bottom: 1.5px dashed #d8c3b0;
-    padding-bottom: 10px;
-    margin-bottom: 14px;
+    position: relative;
+    padding: 6px 14px 14px;
+    margin-bottom: 16px;
+    border-bottom: 1.5px dotted #e3c8bc;
+  }
+  header::before {
+    content: "✦  ✿  ✦";
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.35em;
+    color: #d69a94;
+    margin-bottom: 4px;
   }
   header h1 {
     margin: 0;
-    font-size: 21px;
-    letter-spacing: 0.05em;
-    color: #6b806e;
+    display: inline-block;
+    background: linear-gradient(180deg, transparent 58%, #f7e4e0 58%);
+    padding: 0 10px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #566b5b;
   }
   header p {
-    margin: 4px 0 0;
-    font-size: 11px;
-    color: #b5837d;
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    color: #a8746f;
     font-style: italic;
   }
+
+  /* Staggered journal-card layout */
   .grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px 14px;
+    gap: 14px 16px;
+    align-items: start;
   }
+
+  /* No left anchor bar—instead a centered bookmark/tag header */
   .day {
-    background: #fbf7f3;
-    border: 1px solid #f0e4da;
-    border-left: 4px solid #d49a94;
-    border-radius: 10px;
-    padding: 8px 11px;
+    position: relative;
+    background: #fff9f6;
+    border: 1.5px solid #edd6cd;
+    border-radius: 20px;
+    padding: 18px 13px 12px;
     break-inside: avoid;
   }
   .day:nth-child(even) {
-    background: #f6f9f6;
-    border-color: #e3ebe4;
-    border-left-color: #8ea692;
+    background: #f7faf7;
+    border-color: #d4e2d6;
+    transform: translateY(5px); /* subtle scrapbook stagger */
   }
+
   .day-title {
+    position: absolute;
+    top: -10px;
+    left: 14px;
+    background: #f2cbc6;
+    color: #5c3c39;
     font-weight: 700;
-    font-size: 11.5px;
-    margin-bottom: 5px;
-    color: #566358;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    padding: 2px 11px;
+    border-radius: 999px;
+    border: 1.5px solid #fffdfb;
+    box-shadow: 0 2px 6px rgba(168, 116, 111, 0.16);
     display: flex;
-    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
   }
+  .day:nth-child(even) .day-title {
+    background: #cde0d0;
+    color: #364d3b;
+    box-shadow: 0 2px 6px rgba(86, 107, 91, 0.14);
+  }
+
+  /* Pill-shaped reading chips */
   .chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 5px 9px;
+    gap: 6px;
     font-size: 9.8px;
-    line-height: 1.25;
+    line-height: 1.2;
   }
   .item {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    white-space: nowrap;
-  }
-  .box {
-    width: 10px;
-    height: 10px;
-    border: 1.2px solid #c48c86;
-    border-radius: 3px;
+    gap: 5px;
+    padding: 4px 9px 4px 6px;
+    border-radius: 999px;
     background: #ffffff;
-    display: inline-block;
+    border: 1px solid #ead4cb;
+    color: #534843;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .day:nth-child(even) .item {
+    border-color: #cfe0d2;
+  }
+
+  /* Cute heart/circle check mark */
+  .box {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1.5px solid #cf8f89;
+    background: #fffdfb;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
   }
   .day:nth-child(even) .box {
-    border-color: #7c9680;
+    border-color: #7d9c83;
+  }
+
+  /* Optional: if you wrap <input type="checkbox"> inside .item */
+  .item:has(input:checked) {
+    background: #f5ebe8;
+    border-color: #d6a5a0;
+    color: #8c7775;
+    text-decoration: line-through;
+  }
+  .item:has(input:checked) .box {
+    background: #cf8f89;
+    border-color: #cf8f89;
+  }
+  .item:has(input:checked) .box::after {
+    content: "✓";
+    color: #fff;
+    font-size: 8px;
+    font-weight: 700;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .sheet { box-shadow: none; }
+    .day:nth-child(even) { transform: none; }
   }
 </style>
- 
 </head>
 <body>
   <div class="sheet">
