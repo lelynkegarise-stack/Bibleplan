@@ -9,13 +9,11 @@
   body {
     margin: 0;
     background:
-      radial-gradient(circle at 15% 12%, rgba(242, 214, 218, 0.42) 0, transparent 28%),
-      radial-gradient(circle at 86% 24%, rgba(219, 213, 238, 0.42) 0, transparent 28%),
-      radial-gradient(circle at 22% 86%, rgba(248, 234, 196, 0.48) 0, transparent 30%),
-      radial-gradient(circle at 84% 84%, rgba(206, 227, 211, 0.42) 0, transparent 28%),
-      #fdf9f5;
+      radial-gradient(circle at 14% 16%, rgba(196, 152, 118, 0.22) 0, transparent 30%),
+      radial-gradient(circle at 86% 80%, rgba(132, 152, 166, 0.22) 0, transparent 32%),
+      #f5efe6;
     font-family: "Georgia", serif;
-    color: #4b413c;
+    color: #3f352e;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -23,44 +21,44 @@
   .sheet {
     max-width: 7.8in;
     margin: 0 auto;
-    background: #fffdfb;
-    border: 1.5px solid #e6d5cb;
+    background: #fcf9f3;
+    border: 1.5px solid #d7c7b4;
     box-shadow:
-      0 0 0 6px #fffdfb,
-      0 0 0 7.5px #d7cde4,
-      0 14px 32px rgba(92, 72, 63, 0.08);
+      0 0 0 6px #fcf9f3,
+      0 0 0 7.5px #c5b4a0,
+      0 14px 32px rgba(63, 53, 46, 0.08);
     padding: 22px 24px 26px;
-    border-radius: 26px;
+    border-radius: 24px;
   }
 
   header {
     text-align: center;
     padding: 6px 14px 14px;
     margin-bottom: 18px;
-    border-bottom: 1.5px dotted #e2cfc4;
+    border-bottom: 1.5px dotted #cbb9a4;
   }
   header::before {
-    content: "✿  ✦  ♡  ✦  ✿";
+    content: "✦  §  ✦";
     display: block;
-    font-size: 10.5px;
-    letter-spacing: 0.28em;
-    color: #c7959a;
+    font-size: 11px;
+    letter-spacing: 0.34em;
+    color: #9e6b56;
     margin-bottom: 4px;
   }
   header h1 {
     margin: 0;
     display: inline-block;
-    background: linear-gradient(180deg, transparent 56%, #f5e6c8 56%);
+    background: linear-gradient(180deg, transparent 58%, #ead8bf 58%);
     padding: 0 12px;
     font-size: 22px;
     font-weight: 600;
     letter-spacing: 0.04em;
-    color: #5b4d5c;
+    color: #3f352e;
   }
   header p {
     margin: 6px 0 0;
     font-size: 11.5px;
-    color: #9b7376;
+    color: #7d6759;
     font-style: italic;
   }
 
@@ -72,12 +70,12 @@
   }
 
   .day {
-    --card-bg: #fff8f7;
-    --card-border: #ebd4d4;
-    --tag-bg: #f3d2d4;
-    --tag-text: #5d3f44;
-    --chip-border: #e6c8ca;
-    --dot-border: #cf9499;
+    --card-bg: #faf3ea;
+    --card-border: #e0ccb6;
+    --tag-bg: #e7cbb2;
+    --tag-text: #4a3527;
+    --chip-border: #d9c2a9;
+    --dot-border: #a87453;
 
     position: relative;
     background: var(--card-bg);
@@ -88,38 +86,37 @@
     page-break-inside: avoid;
   }
 
-  /* Mixed palette across cards (no left/right lock) */
-  .day.tone-sage {
-    --card-bg: #f6faf7;
-    --card-border: #d2e2d6;
-    --tag-bg: #cfe2d4;
-    --tag-text: #39503f;
-    --chip-border: #c5dacb;
-    --dot-border: #7f9f88;
+  .day.tone-slate {
+    --card-bg: #f3f6f8;
+    --card-border: #cbd6de;
+    --tag-bg: #cfdbe3;
+    --tag-text: #2f414d;
+    --chip-border: #c1ced8;
+    --dot-border: #6c8596;
   }
-  .day.tone-lavender {
-    --card-bg: #f9f7fc;
-    --card-border: #ddd6ea;
-    --tag-bg: #dfd7ee;
-    --tag-text: #493f5c;
-    --chip-border: #d2c8e4;
-    --dot-border: #9c8bb8;
+  .day.tone-terracotta {
+    --card-bg: #fbf2ef;
+    --card-border: #e3c4ba;
+    --tag-bg: #e6bfb3;
+    --tag-text: #543229;
+    --chip-border: #dab7ac;
+    --dot-border: #b36b59;
   }
-  .day.tone-butter {
-    --card-bg: #fdfaf2;
-    --card-border: #ede0be;
-    --tag-bg: #f4e4b8;
-    --tag-text: #5c4e2e;
-    --chip-border: #e6d5ab;
-    --dot-border: #c7a965;
+  .day.tone-olive {
+    --card-bg: #f5f7f1;
+    --card-border: #d4dcc9;
+    --tag-bg: #d7e0cb;
+    --tag-text: #3d4832;
+    --chip-border: #c9d2bd;
+    --dot-border: #768764;
   }
-  .day.tone-apricot {
-    --card-bg: #fff8f2;
-    --card-border: #efd7c5;
-    --tag-bg: #f5d8c2;
-    --tag-text: #5e4334;
-    --chip-border: #e8cbb5;
-    --dot-border: #cf9b76;
+  .day.tone-cocoa {
+    --card-bg: #f7f2ed;
+    --card-border: #d9cbbd;
+    --tag-bg: #decbb9;
+    --tag-text: #47382c;
+    --chip-border: #cfc0b0;
+    --dot-border: #8c6e58;
   }
 
   .day:nth-child(3n) { transform: translateY(4px); }
@@ -136,8 +133,8 @@
     letter-spacing: 0.04em;
     padding: 2px 11px;
     border-radius: 999px;
-    border: 1.5px solid #fffdfb;
-    box-shadow: 0 2px 6px rgba(92, 72, 63, 0.12);
+    border: 1.5px solid #fcf9f3;
+    box-shadow: 0 2px 6px rgba(63, 53, 46, 0.12);
     display: flex;
     gap: 6px;
     align-items: center;
@@ -158,20 +155,20 @@
     border-radius: 999px;
     background: #ffffff;
     border: 1px solid var(--chip-border);
-    color: #534843;
+    color: #493e37;
   }
   .box {
     width: 11px;
     height: 11px;
     border-radius: 50%;
     border: 1.5px solid var(--dot-border);
-    background: #fffdfb;
+    background: #fcf9f3;
     display: inline-block;
     flex-shrink: 0;
   }
 
   @media print {
-    body { background: #fdf9f5; }
+    body { background: #f5efe6; }
     .sheet { max-width: none; box-shadow: none; border-radius: 18px; }
     .day { transform: none; }
   }
@@ -217,11 +214,10 @@ const days = [
   ["Day 39",["Acts 26",	"Acts 27",	"Acts 28",	"Col 1",	"Col 2",	"Col 3",	"Col 4",	"Phm 1",	"Eph 1",	"Eph 2",	"Eph 3",	"Eph 4",	"Eph 5",	"Eph 6",	"Php 1",	"Php 2",	"Php 3",	"Php 4",	"1 Tim 1",	"1 Tim 2",	"1 Tim 3",	"1 Tim 4",	"1 Tim 5",	"1 Tim 6",	"Titus 1",	"Titus 2",	"Titus 3",	"1 Pet 1",	"1 Pet 2",	"1 Pet 3",	"1 Pet 4",	"1 Pet 5",	"Heb 1",	"Heb 2",	"Heb 3",	"Heb 4",	"Heb 5",	"Heb 6",	"Heb 7",	"Heb 8",	"Heb 9",	"Heb 10"]],
   ["Day 40",["Heb 11",	"Heb 12",	"Heb 13",	"2 Tim 1",	"2 Tim 2",	"2 Tim 3",	"2 Tim 4",	"2 Pet 1",	"2 Pet 2",	"2 Pet 3",	"Jude 1",	"1 John 1",	"1 John 2",	"1 John 3",	"1 John 4",	"1 John 5",	"2 John 1",	"3 John 1",	"Rev 1",	"Rev 2",	"Rev 3",	"Rev 4",	"Rev 5",	"Rev 6",	"Rev 7",	"Rev 8",	"Rev 9",	"Rev 10",	"Rev 11",	"Rev 12",	"Rev 13",	"Rev 14",	"Rev 15",	"Rev 16",	"Rev 17",	"Rev 18",	"Rev 19",	"Rev 20",	"Rev 21",	"Rev 22",]]
 ];
-const tones = ["tone-butter", "tone-lavender", "tone-apricot", "tone-sage", "tone-blush"];
-const icons = ["✿", "✦", "♡", "❀", "✧"];
+const tones = ["tone-slate", "tone-terracotta", "tone-olive", "tone-cocoa", ""];
+const icons = ["✦", "§", "✧", "◈", "·"];
 const root = document.getElementById("plan");
 days.forEach(([label, items], i) => {
-  // Offset every other row so adjacent cards across columns rarely match
   const tone = tones[(i * 2 + (i % 2)) % tones.length];
   const icon = icons[i % icons.length];
   const card = document.createElement("section");
